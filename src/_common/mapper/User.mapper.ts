@@ -1,5 +1,5 @@
-import { User } from "src/user/entities/user.entity";
-import { UserResponse } from "../response/User.response";
+import { User } from "@user/entities/user.entity";
+import { UserResponse } from "@common/response/User.response";
 
 export class UserMapper {
     static toDto(user: User): UserResponse {

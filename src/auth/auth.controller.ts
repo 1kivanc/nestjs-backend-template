@@ -1,15 +1,15 @@
 import { BadGatewayException, Body, Controller, Get, Inject, Post, Req, Res, SetMetadata, UseGuards } from '@nestjs/common';
-import { LoginRequestDTO } from './dto/request/LoginRequest.dto';
+import { LoginRequestDTO } from '@auth/dto/request/LoginRequest.dto';
 import { Response } from 'express';
-import { LoginResponseDTO } from './dto/response/Login.response.dto';
-import { BaseResponse } from 'src/_base/response/base.response';
-import { ResponseMessages } from 'src/_common/enums/ResponseMessages.enum';
-import { AuthService } from './auth.service';
-import { RegisterRequestDTO } from './dto/request/RegisterRequest.dto';
-import { UserTypes } from 'src/_common/enums/UserTypes.enum';
-import { RegisterResponseDTO } from './dto/response/Register.response.dto';
-import { RolesGuard } from 'src/_common/guard/roles.guard';
-import { UserMapper } from 'src/_common/mapper/User.mapper';
+import { LoginResponseDTO } from '@auth/dto/response/Login.response.dto';
+import { BaseResponse } from '@base/response/base.response';
+import { ResponseMessages } from '@common/enums/ResponseMessages.enum';
+import { AuthService } from '@auth/auth.service';
+import { RegisterRequestDTO } from '@auth/dto/request/RegisterRequest.dto';
+import { UserTypes } from '@common/enums/UserTypes.enum';
+import { RegisterResponseDTO } from '@auth/dto/response/Register.response.dto';
+import { RolesGuard } from '@common/guard/roles.guard';
+import { UserMapper } from '@common/mapper/User.mapper';
 
 import { ApiTags, ApiResponse } from '@nestjs/swagger';
 

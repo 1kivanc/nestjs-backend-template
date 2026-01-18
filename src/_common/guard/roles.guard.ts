@@ -1,9 +1,9 @@
 import { CanActivate, ExecutionContext, Injectable, UnauthorizedException } from "@nestjs/common";
 import { Reflector } from "@nestjs/core";
 import { Observable } from "rxjs";
-import { UserTypes } from "../enums/UserTypes.enum";
+import { UserTypes } from "@common/enums/UserTypes.enum";
 import { JwtService } from "@nestjs/jwt";
-import { JwtPayload } from "../payloads/jwt.payload";
+import { JwtPayload } from "@common/payloads/jwt.payload";
 
 @Injectable()
 export class RolesGuard implements CanActivate {

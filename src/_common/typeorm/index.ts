@@ -1,4 +1,4 @@
-import { User } from "../../user/entities/user.entity";
+import { User } from "@user/entities/user.entity";
 
 const entities = [User];
 export default entities;

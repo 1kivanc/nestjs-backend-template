@@ -1,12 +1,12 @@
 import { BadGatewayException, Injectable, NotFoundException } from '@nestjs/common';
-import { LoginRequestDTO } from './dto/request/LoginRequest.dto';
+import { LoginRequestDTO } from '@auth/dto/request/LoginRequest.dto';
 import * as bcrypt from 'bcrypt';
-import { ResponseMessages } from 'src/_common/enums/ResponseMessages.enum';
-import { RegisterRequestDTO } from './dto/request/RegisterRequest.dto';
+import { ResponseMessages } from '@common/enums/ResponseMessages.enum';
+import { RegisterRequestDTO } from '@auth/dto/request/RegisterRequest.dto';
 import { JwtService } from '@nestjs/jwt';
-import { JwtPayload } from 'src/_common/payloads/jwt.payload';
-import { UserService } from 'src/user/user.service';
-import { UserTypes } from 'src/_common/enums/UserTypes.enum';
+import { JwtPayload } from '@common/payloads/jwt.payload';
+import { UserService } from '@user/user.service';
+import { UserTypes } from '@common/enums/UserTypes.enum';
 
 @Injectable()
 export class AuthService {

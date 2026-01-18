@@ -1,6 +1,6 @@
 import { Column, Entity } from "typeorm";
-import { BaseEntity } from "src/_base/entity/base.entity";
-import { UserTypes } from "src/_common/enums/UserTypes.enum";
+import { BaseEntity } from "@base/entity/base.entity";
+import { UserTypes } from "@common/enums/UserTypes.enum";
 import { ApiProperty } from "@nestjs/swagger";
 
 @Entity()

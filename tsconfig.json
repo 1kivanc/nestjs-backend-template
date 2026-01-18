@@ -20,6 +20,13 @@
     "noFallthroughCasesInSwitch": true,
     "noImplicitReturns": true,
     "noImplicitThis": true,
-    "strictPropertyInitialization": false
+    "strictPropertyInitialization": false,
+    "paths": {
+      "@common/*": ["src/_common/*"],
+      "@base/*": ["src/_base/*"],
+      "@auth/*": ["src/auth/*"],
+      "@user/*": ["src/user/*"],
+      "@app/*": ["src/*"]
+    }
   }
 }

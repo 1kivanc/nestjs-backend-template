@@ -1,5 +1,5 @@
-import { BaseResponse } from "src/_base/response/base.response";
-import { UserResponse } from "src/_common/response/User.response";
+import { BaseResponse } from "@base/response/base.response";
+import { UserResponse } from "@common/response/User.response";
 import { ApiProperty } from "@nestjs/swagger";
 
 export class RegisterResponse {

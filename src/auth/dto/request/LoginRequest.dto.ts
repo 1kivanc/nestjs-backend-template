@@ -1,5 +1,5 @@
 import { IsNotEmpty, IsStrongPassword, MaxLength, MinLength } from "class-validator";
-import { DtoPrefix, getValidationMessage, ValidationType } from "src/_common/enums/ValidationMessages.enum";
+import { DtoPrefix, getValidationMessage, ValidationType } from "@common/enums/ValidationMessages.enum";
 import { ApiProperty } from "@nestjs/swagger";
 
 export class LoginRequestDTO {

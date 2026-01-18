@@ -1,15 +1,14 @@
 import { ExceptionFilter, Catch, ArgumentsHost, HttpException } from '@nestjs/common';
-import { Request, Response } from 'express';
-import { BaseResponse } from 'src/_base/response/base.response';
-import { ResponseMessages } from '../enums/ResponseMessages.enum';
-import { DtoPrefix } from '../enums/ValidationMessages.enum';
+import { Response } from 'express';
+import { BaseResponse } from '@base/response/base.response';
+import { ResponseMessages } from '@common/enums/ResponseMessages.enum';
+import { DtoPrefix } from '@common/enums/ValidationMessages.enum';
 
 @Catch(HttpException)
 export class HttpExceptionFilter implements ExceptionFilter {
     catch(exception: HttpException, host: ArgumentsHost) {
         const ctx = host.switchToHttp();
         const response: Response = ctx.getResponse<Response>();
-        const request: Request = ctx.getRequest<Request>();
         const status = exception.getStatus();
 
         const prefixList: DtoPrefix[] = Object.values(DtoPrefix);

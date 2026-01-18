@@ -1,4 +1,4 @@
-import { UserTypes } from "../enums/UserTypes.enum";
+import { UserTypes } from "@common/enums/UserTypes.enum";
 
 export interface JwtPayload {
     email: string;

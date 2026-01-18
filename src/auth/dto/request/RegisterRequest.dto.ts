@@ -1,6 +1,5 @@
-import { IsEnum, IsNotEmpty, IsStrongPassword, MaxLength, MinLength } from "class-validator";
-import { UserTypes } from "src/_common/enums/UserTypes.enum";
-import { DtoPrefix, getValidationMessage, ValidationType } from "src/_common/enums/ValidationMessages.enum";
+import { IsNotEmpty, IsStrongPassword, MaxLength, MinLength } from "class-validator";
+import { DtoPrefix, getValidationMessage, ValidationType } from "@common/enums/ValidationMessages.enum";
 import { ApiProperty } from "@nestjs/swagger";
 
 export class RegisterRequestDTO {

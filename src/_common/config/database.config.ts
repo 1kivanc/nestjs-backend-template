@@ -1,5 +1,5 @@
 import { registerAs } from "@nestjs/config";
-import entities from "../typeorm";
+import entities from "@common/typeorm";
 
 export default registerAs('database', () => {
     return ({
